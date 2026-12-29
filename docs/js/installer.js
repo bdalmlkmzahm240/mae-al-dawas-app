@@ -1,6 +1,5 @@
 (() => {
-  const DEFAULT_APK_URL =
-    'https://github.com/bdalmlkmzahm240/mae-al-dawas-app/releases/download/v1.0.0/MaeAlDawas-v1.0.apk';
+  const DEFAULT_APK_URL = './downloads/MaeAlDawas-v1.0.apk';
   const LATEST_RELEASE_API =
     'https://api.github.com/repos/bdalmlkmzahm240/mae-al-dawas-app/releases/latest';
 

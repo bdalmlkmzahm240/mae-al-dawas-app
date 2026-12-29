@@ -18,4 +18,5 @@ local.properties
 *.keystore
 *.p12
 *.apk
+!docs/downloads/*.apk
 *.aab

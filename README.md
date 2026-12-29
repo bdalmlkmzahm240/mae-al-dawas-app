@@ -5,8 +5,8 @@
 ## التثبيت على الهاتف (مجاناً)
 - **صفحة التثبيت المباشر (APK + PWA):**
   https://bdalmlkmzahm240.github.io/mae-al-dawas-app/
-- **تحميل تطبيق الأندرويد (Release APK موقّع):**
-  من تبويب [Releases](https://github.com/bdalmlkmzahm240/mae-al-dawas-app/releases/latest)
+- **تحميل تطبيق الأندرويد مباشرة (Release APK موقّع):**
+  https://bdalmlkmzahm240.github.io/mae-al-dawas-app/downloads/MaeAlDawas-v1.0.apk
 - **تطبيق الويب (PWA):**
   https://bdalmlkmzahm240.github.io/mae-al-dawas-app/app.html
 
