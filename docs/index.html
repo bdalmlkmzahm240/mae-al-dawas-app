@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.github.com https://hkxiqznelunsjmruvexe.supabase.co; manifest-src 'self'; base-uri 'self'; form-action 'self';" />
+  <title>مياه الدواس — تحميل وتثبيت التطبيق على الهاتف</title>
+  <meta name="description" content="الصفحة الرسمية لتحميل وتثبيت تطبيق مياه الدواس للأندرويد (APK) أو تشغيل وتثبيت نسخة الويب (PWA) مباشرة على الهاتف." />
+  <meta name="theme-color" content="#063B65" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="portal-header">
+    <div class="hero-inner">
+      <img src="./icons/icon-192.png" alt="شعار تطبيق مياه الدواس" class="brand-mark" width="84" height="84" />
+      <h1>مياه الدواس — تثبيت التطبيق على الهاتف</h1>
+      <p class="hero-subtitle">
+        نظام إدارة توزيع المياه والمبيعات والمخزون والتحصيلات والعهدة. يمكنك تثبيت تطبيق الأندرويد مباشرة أو استخدام نسخة الويب القابلة للتثبيت (PWA) حتى بدون إنترنت.
+      </p>
+      <div class="meta-strip tabular">
+        <span id="version-badge">الإصدار: v1.0.0</span>
+        <span>•</span>
+        <span id="size-badge">حجم APK: 3.5 MB</span>
+        <span>•</span>
+        <span>أندرويد 8.0+ وجميع المتصفحات</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container portal-main">
+    <div class="install-grid">
+      <section class="card card-elevated" aria-labelledby="install-options-title">
+        <h2 id="install-options-title">اختر طريقة التثبيت على هاتفك</h2>
+        <p class="lead">
+          يعمل التطبيقان على نفس حسابات وصلاحيات نظام <strong>مياه الدواس</strong> مع حفظ محلي للعمل بدون إنترنت.
+        </p>
+
+        <div class="action-stack">
+          <a
+            id="apk-download-btn"
+            class="btn btn-primary"
+            href="https://github.com/bdalmlkmzahm240/mae-al-dawas-app/releases/download/v1.0.0/MaeAlDawas-v1.0.apk"
+            download="MaeAlDawas-v1.0.apk"
+          >
+            <span>
+              تحميل وتثبيت تطبيق الأندرويد (APK)
+              <span class="btn-subtext">نسخة Release موقّعة ومشفّرة — سريعة التثبيت (3.5 MB)</span>
+            </span>
+          </a>
+
+          <button id="pwa-install-btn" type="button" class="btn btn-teal">
+            <span>
+              تثبيت نسخة الويب على الشاشة الرئيسية (PWA)
+              <span class="btn-subtext">يعمل كتطبيق مستقل على أندرويد وآيفون والكمبيوتر</span>
+            </span>
+          </button>
+
+          <a id="open-web-app-btn" class="btn btn-outline" href="./app.html">
+            فتح نظام الويب الآن في المتصفح
+          </a>
+        </div>
+
+        <div id="pwa-status-box" class="notice-box hidden" role="status"></div>
+      </section>
+
+      <aside class="card qr-box" aria-labelledby="qr-title">
+        <h2 id="qr-title">افتح الصفحة من جوالك</h2>
+        <p class="lead">وجّه كاميرا الهاتف إلى الرمز لفتح صفحة التثبيت مباشرة.</p>
+
+        <div class="qr-frame">
+          <img src="./icons/qr-install.svg" alt="رمز QR لفتح صفحة تثبيت مياه الدواس" width="170" height="170" />
+        </div>
+
+        <div class="row-actions">
+          <button id="copy-link-btn" type="button" class="btn btn-outline btn-sm">نسخ الرابط</button>
+          <button id="share-link-btn" type="button" class="btn btn-outline btn-sm">مشاركة</button>
+        </div>
+
+        <div id="share-feedback" class="notice-box hidden" role="status"></div>
+      </aside>
+    </div>
+
+    <section class="steps-section" aria-label="خطوات التثبيت">
+      <article class="step-card">
+        <div class="step-num">1</div>
+        <h3>تحميل ملف التطبيق</h3>
+        <p>اضغط على زر «تحميل وتثبيت تطبيق الأندرويد» من هاتفك، وسينزل ملف <code>MaeAlDawas-v1.0.apk</code> خلال ثوانٍ.</p>
+      </article>
+
+      <article class="step-card">
+        <div class="step-num">2</div>
+        <h3>السماح بالتثبيت</h3>
+        <p>افتح الملف بعد اكتمال التحميل. إذا طلب منك الهاتف السماح بالتثبيت من المتصفح أو مدير الملفات، فعّل الخيار واضغط «تثبيت».</p>
+      </article>
+
+      <article class="step-card">
+        <div class="step-num">3</div>
+        <h3>أو ثبّت نسخة الويب فوراً</h3>
+        <p>لمستخدمي الآيفون أو للتشغيل الفوري بدون تحميل APK، اضغط «تثبيت نسخة الويب (PWA)» أو اختر «إضافة إلى الشاشة الرئيسية».</p>
+      </article>
+    </section>
+
+    <section class="card mt-18" aria-labelledby="security-title">
+      <h2 id="security-title">المزايا والأمان في هذا الإصدار</h2>
+      <p class="lead">تمت مراجعة المشروع وتأمينه وإصداره مجاناً بالكامل:</p>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">تشفير الهاتف</div>
+          <div class="kpi-value kpi-value-sm">AES-256-GCM Keystore</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">حماية الجلسات</div>
+          <div class="kpi-value kpi-value-sm">عزل بيانات كل مستخدم</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">الاتصال بالخادم</div>
+          <div class="kpi-value kpi-value-sm">HTTPS + التحقق من الصلاحيات</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">العمل الميداني</div>
+          <div class="kpi-value kpi-value-sm">حفظ أوفلاين + مزامنة</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="portal-footer">
+    <p>
+      مياه الدواس — الكود المصدري والمشروع متاح في
+      <a href="https://github.com/bdalmlkmzahm240/mae-al-dawas-app" target="_blank" rel="noopener noreferrer">مستودع GitHub</a>
+      •
+      <a href="https://github.com/bdalmlkmzahm240/mae-al-dawas-app/releases/latest" target="_blank" rel="noopener noreferrer">صفحة الإصدارات</a>
+    </p>
+  </footer>
+
+  <script src="./js/installer.js"></script>
+</body>
+</html>

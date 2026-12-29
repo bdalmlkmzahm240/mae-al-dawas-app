@@ -1,0 +1,39 @@
+# Keep rules for R8 / AGP release builds
+
+# Kotlinx Serialization
+-keepattributes *Annotation*, InnerClasses, EnclosingMethod, Signature
+-keep,allowobfuscation,allowshrinking class kotlinx.serialization.json.** { *; }
+-keepclassmembers class kotlinx.serialization.json.** { *** Companion; }
+-keepclasseswithmembers class kotlinx.serialization.json.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+-keepclassmembers class io.github.jan.supabase.** { *** Companion; }
+-keepclasseswithmembers class io.github.jan.supabase.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+-if @kotlinx.serialization.Serializable class **
+-keepclassmembers class <1> {
+    static <1>$Companion Companion;
+}
+-if @kotlinx.serialization.Serializable class ** {
+    static **$* *;
+}
+-keepclassmembers class <2>$<3> {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+
+# Supabase & Ktor reflection/service loaders
+-keep class io.github.jan.supabase.** { *; }
+-keep class io.ktor.** { *; }
+-dontwarn io.ktor.**
+-dontwarn kotlinx.serialization.**
+-dontwarn org.slf4j.**
+-dontwarn java.lang.management.**
+-dontwarn javax.naming.**
+
+# Strip verbose debug logs in release builds
+-assumenosideeffects class android.util.Log {
+    public static int v(...);
+    public static int d(...);
+    public static int i(...);
+}

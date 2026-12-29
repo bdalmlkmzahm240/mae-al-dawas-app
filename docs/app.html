@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://hkxiqznelunsjmruvexe.supabase.co; manifest-src 'self'; base-uri 'self'; form-action 'self';" />
+  <title>مياه الدواس — نظام التوزيع والحسابات</title>
+  <meta name="description" content="تطبيق ويب مياه الدواس لإدارة التوزيع والمبيعات والمخزون والبقالات والعهدة." />
+  <meta name="theme-color" content="#063B65" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="auth-view" class="auth-wrapper">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <img src="./icons/icon-192.png" alt="شعار مياه الدواس" width="52" height="52" />
+        <div>
+          <h1>مياه الدواس</h1>
+          <p id="auth-mode-title" class="muted-subtitle">تسجيل الدخول</p>
+        </div>
+      </div>
+
+      <form id="auth-form" class="form-stack" novalidate>
+        <div class="field-group">
+          <label for="auth-email">البريد الإلكتروني</label>
+          <input id="auth-email" class="input" type="email" autocomplete="email" maxlength="254" required />
+        </div>
+
+        <div class="field-group">
+          <label for="auth-password">كلمة المرور</label>
+          <div class="password-wrap">
+            <input id="auth-password" class="input" type="password" autocomplete="current-password" maxlength="128" required />
+            <button id="toggle-password-btn" type="button" class="btn btn-outline btn-sm">إظهار</button>
+          </div>
+        </div>
+
+        <button id="auth-submit-btn" type="submit" class="btn btn-primary">دخول</button>
+        <button id="auth-switch-btn" type="button" class="btn btn-outline">إنشاء حساب موزع جديد</button>
+        <a href="./index.html" class="btn btn-outline btn-sm">صفحة تحميل تطبيق الأندرويد (APK)</a>
+      </form>
+
+      <div id="auth-message" class="notice-box hidden" role="alert"></div>
+    </div>
+  </div>
+
+  <div id="app-view" class="app-shell hidden">
+    <header class="app-header">
+      <div class="app-header-top">
+        <div>
+          <div class="app-title">مياه الدواس</div>
+          <div id="header-role" class="app-role">النظام</div>
+          <span id="network-pill" class="status-pill">متصل</span>
+        </div>
+        <button id="logout-btn" type="button" class="btn btn-outline btn-sm btn-logout">خروج</button>
+      </div>
+
+      <div id="header-sync" class="header-sync"></div>
+      <div id="sync-banner" class="sync-banner hidden" role="status"></div>
+    </header>
+
+    <nav class="nav-tabs" aria-label="أقسام النظام">
+      <div id="nav-tabs-inner" class="nav-tabs-inner"></div>
+    </nav>
+
+    <main id="app-content" class="app-content"></main>
+  </div>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
